@@ -1,20 +1,20 @@
 {
-  "name": "pyats_aetest",
-  "package": "pyats.aetest",
-  "version": "1.0.0",
-  "title": "مكتبة pyats_aetest — مكتبة pyats للغة APL للغة APL",
-  "description": "مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة pyats.",
-  "entry": "pyats_aetest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyats.aetest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyats_aetest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyats_aetest"
+ "name": "pyats_aetest",
+ "package": "pyats.aetest",
+ "version": "1.0.0",
+ "title": "مكتبة pyats_aetest للغة APL",
+ "description": "مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة pyats.",
+ "entry": "pyats_aetest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyats.aetest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyats_aetest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyats_aetest"
 }
